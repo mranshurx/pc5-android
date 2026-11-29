@@ -3799,9 +3799,9 @@
       "deviceLimit": "single",
       "devices": [],
       "createdAt": "2026-11-13T11:27:09.931Z",
-      "startedAt": null,
-      "activatedAt": null,
-      "expiresAt": null
+      "startedAt": "2026-11-29T12:02:12.267Z",
+      "activatedAt": "2026-11-29T12:02:12.267Z",
+      "expiresAt": "2026-11-29T15:02:12.267Z"
     },
     {
       "key": "PC5-PVN8AD",
