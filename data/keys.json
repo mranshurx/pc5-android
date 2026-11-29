@@ -7419,6 +7419,17 @@
       "startedAt": "2026-11-28T14:41:20.038Z",
       "activatedAt": "2026-11-28T14:41:20.038Z",
       "expiresAt": "2026-11-28T15:41:20.038Z"
+    },
+    {
+      "key": "PC5-D19SG9",
+      "durationHours": 168,
+      "maxDevices": 1,
+      "deviceLimit": "single",
+      "devices": [],
+      "createdAt": "2026-11-29T13:05:03.497Z",
+      "startedAt": null,
+      "activatedAt": null,
+      "expiresAt": null
     }
   ],
   "maintenance": {
