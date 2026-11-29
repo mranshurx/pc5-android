@@ -7414,12 +7414,9 @@
     }
   ],
   "maintenance": {
-    "enabled": false,
+    "enabled": true,
     "message": "Garena patch update wait some time.",
-    "since": null,
-    "lastPausedMs": 66824158,
-    "lastPausedKeys": 17,
-    "lastEndedAt": "2026-11-29T11:48:50.335Z"
+    "since": "2026-11-29T12:04:42.090Z"
   },
   "features": {
     "aimbot": "",
