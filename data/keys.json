@@ -3823,7 +3823,14 @@
       "durationHours": 3,
       "maxDevices": 1,
       "deviceLimit": "single",
-      "devices": [],
+      "devices": [
+        {
+          "id": "D452f7866740a42c4",
+          "firstSeen": "2026-11-29T15:03:43.793Z",
+          "lastSeen": "2026-11-29T15:03:43.793Z",
+          "ua": "Mozilla/5.0 (Linux; Android 16; V2511 Build/BP2A.250605.031.A3_V000L1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.8103.50 Mobile Safari/537.36"
+        }
+      ],
       "createdAt": "2026-11-13T11:27:11.553Z",
       "startedAt": "2026-11-29T15:03:42.471Z",
       "activatedAt": "2026-11-29T15:03:42.471Z",
