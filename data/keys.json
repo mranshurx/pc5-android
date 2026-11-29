@@ -3553,9 +3553,9 @@
       "deviceLimit": "single",
       "devices": [],
       "createdAt": "2026-11-13T11:24:22.057Z",
-      "startedAt": null,
-      "activatedAt": null,
-      "expiresAt": null
+      "startedAt": "2026-11-29T12:39:44.780Z",
+      "activatedAt": "2026-11-29T12:39:44.780Z",
+      "expiresAt": "2026-11-29T13:39:44.780Z"
     },
     {
       "key": "PC5-WYG36D",
