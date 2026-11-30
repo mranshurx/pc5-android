@@ -7433,7 +7433,14 @@
       "durationHours": 168,
       "maxDevices": 1,
       "deviceLimit": "single",
-      "devices": [],
+      "devices": [
+        {
+          "id": "D12345678",
+          "firstSeen": "2026-11-30T05:38:09.459Z",
+          "lastSeen": "2026-11-30T05:38:09.459Z",
+          "ua": "curl/8.22.0"
+        }
+      ],
       "createdAt": "2026-11-29T13:05:03.497Z",
       "startedAt": "2026-11-30T05:33:33.744Z",
       "activatedAt": "2026-11-30T05:33:33.744Z",
