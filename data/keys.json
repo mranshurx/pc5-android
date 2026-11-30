@@ -7455,7 +7455,9 @@
   "node": {
     "uri": ""
   },
-  "meta": {},
+  "meta": {
+    "sessionSecret": "a9236cfccf1351e9f9848fb5057c988a0ccd4deac88fe2ee5c08188520f6453f"
+  },
   "pricing": {
     "1": 2,
     "3": 4,
