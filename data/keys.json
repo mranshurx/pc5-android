@@ -3851,9 +3851,9 @@
       "deviceLimit": "single",
       "devices": [],
       "createdAt": "2026-11-13T11:27:13.090Z",
-      "startedAt": null,
-      "activatedAt": null,
-      "expiresAt": null
+      "startedAt": "2026-11-30T09:01:45.977Z",
+      "activatedAt": "2026-11-30T09:01:45.977Z",
+      "expiresAt": "2026-11-30T12:01:45.977Z"
     },
     {
       "key": "PC5-028XZC",
