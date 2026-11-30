@@ -7499,6 +7499,21 @@
       "qr": "",
       "createdAt": "2026-11-30T04:17:59.239Z",
       "lastLoginAt": "2026-11-30T04:18:13.267Z"
+    },
+    {
+      "id": "R162fe594d294d0c1",
+      "username": "test",
+      "passSalt": "a637f343fd2c60b002f236b8",
+      "passHash": "0d2d03f8c59d84f47a2ba154415e3806700a66be09ddbb3e74d3bc96841e472a",
+      "credits": 0,
+      "active": true,
+      "note": "",
+      "prices": {},
+      "subPrices": {},
+      "parentId": "Rd89a4553412c0ad9",
+      "qr": "",
+      "createdAt": "2026-11-30T04:19:05.992Z",
+      "lastLoginAt": null
     }
   ],
   "topups": []
